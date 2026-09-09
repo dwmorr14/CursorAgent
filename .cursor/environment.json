@@ -1,0 +1,18 @@
+{
+  "name": "CursorAgent (Next.js + Prisma + PostgreSQL)",
+  "user": "ubuntu",
+  "install": "./scripts/cloud-install.sh",
+  "start": "./scripts/cloud-start.sh",
+  "terminals": [
+    {
+      "name": "next-dev",
+      "command": "npm run dev"
+    }
+  ],
+  "ports": [
+    {
+      "name": "web",
+      "port": 3000
+    }
+  ]
+}
